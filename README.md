@@ -92,7 +92,7 @@ Automate repetitive work, tune performance, and make deployment and infrastructu
   <tr>
     <td width="50%" align="center" valign="top">
 
-<img src="https://github-readme-stats.vercel.app/api?username=thailymmo&show_icons=true&theme=transparent&hide_border=true&rank_icon=default&include_all_commits=true" alt="GitHub statistics" width="100%" />
+<img src="https://github-readme-stats-rho-ten-82.vercel.app/api?username=thailymmo&show_icons=true&theme=transparent&hide_border=true&rank_icon=default&include_all_commits=true&count_private=true&cache_seconds=1800" alt="GitHub statistics" width="100%" />
 
 </td>
     <td width="50%" align="center" valign="top">
