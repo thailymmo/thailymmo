@@ -84,8 +84,8 @@ Automate repetitive work, tune performance, and make deployment and infrastructu
 
 ### 🏆 GitHub Profile Trophies
 
-<a href="https://github-profile-trophy-thailymmos-projects.vercel.app/?username=thailymmo">
-  <img src="https://github-profile-trophy-thailymmos-projects.vercel.app/?username=thailymmo" alt="GitHub profile trophies for Thaily" width="100%" />
+<a href="https://github-profile-trophy-thailymmos-projects.vercel.app/?username=thailymmo&v=2">
+  <img src="https://github-profile-trophy-thailymmos-projects.vercel.app/?username=thailymmo&v=2" alt="GitHub profile trophies for Thaily" width="100%" />
 </a>
 
 <table>
