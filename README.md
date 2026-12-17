@@ -82,11 +82,17 @@ Automate repetitive work, tune performance, and make deployment and infrastructu
 
 <a href="https://github.com/thailymmo?tab=achievements">🏆 View my official GitHub Achievements</a>
 
+### 🏆 GitHub Profile Trophies
+
+<a href="https://github-profile-trophy.vercel.app/?username=thailymmo&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=2&column=4">
+  <img src="https://github-profile-trophy.vercel.app/?username=thailymmo&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=2&column=4" alt="GitHub profile trophies for Thaily" width="100%" />
+</a>
+
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
 
-<img src="https://github-readme-stats-rho-ten-82.vercel.app/api?username=thailymmo&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true&cache_seconds=1800" alt="GitHub statistics" width="100%" />
+<img src="https://github-readme-stats-rho-ten-82.vercel.app/api?username=thailymmo&show_icons=true&theme=transparent&hide_border=true&rank_icon=default&include_all_commits=true&count_private=true&cache_seconds=1800" alt="GitHub statistics" width="100%" />
 
 </td>
     <td width="50%" align="center" valign="top">
