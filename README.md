@@ -46,6 +46,7 @@ Think beyond the happy path: permissions, tenant isolation, authentication, and 
 
 <img src="https://img.shields.io/badge/03-IMPROVE-06b6d4?style=for-the-badge" alt="Improve" />
 
+
 Automate repetitive work, tune performance, and make deployment and infrastructure less painful.
 
 </td>
